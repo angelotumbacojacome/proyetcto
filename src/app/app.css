@@ -1,0 +1,40 @@
+/* ============================================
+   ESTILOS GLOBALES DE LA APLICACIÓN
+   ============================================ */
+
+/* Estilos que se aplican a toda la aplicación */
+/* Úsalo para colores globales, fuentes, etc. */
+
+/* Fondo general de la aplicación */
+body {
+  background-color: #ffffff !important; /* Fondo blanco - Cambia este valor */
+  /* Ejemplos:
+     - Gris claro: #f5f5f5
+     - Blanco: #ffffff
+     - Gris muy claro: #fafafa
+  */
+  color: #333333 !important; /* Color del texto por defecto - Cambia este valor */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* ============================================
+   EJEMPLOS DE COLORES PERSONALIZADOS:
+   ============================================
+   
+   Para un tema oscuro:
+   body {
+     background-color: #1a1a1a !important;
+     color: #ffffff !important;
+   }
+   
+   Para un tema claro con fondo gris:
+   body {
+     background-color: #f5f5f5 !important;
+     color: #333333 !important;
+   }
+   
+   ============================================ */
+
+
+
+

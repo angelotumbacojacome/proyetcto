@@ -1,0 +1,59 @@
+/* ============================================
+   ESTILOS DEL COPYRIGHT/FOOTER - MODIFICA LOS COLORES AQUÍ
+   ============================================ */
+
+/* Fondo del footer */
+footer {
+  background-color: #f8f9fa !important; /* Fondo gris claro - Cambia este valor */
+  /* Ejemplos:
+     - Blanco: #ffffff
+     - Gris oscuro: #343a40
+     - Azul oscuro: #0D1B2A
+     - Negro: #000000
+  */
+  color: #6c757d !important; /* Color del texto - Cambia este valor */
+  /* Ejemplos:
+     - Negro: #000000
+     - Gris oscuro: #333333
+     - Blanco: #ffffff (si el fondo es oscuro)
+  */
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: auto;
+}
+
+/* Texto del copyright */
+footer small {
+  color: #6c757d !important; /* Color gris - Cambia este valor */
+  font-size: 0.875rem;
+}
+
+/* ============================================
+   EJEMPLOS DE COLORES PERSONALIZADOS:
+   ============================================
+   
+   Para un footer oscuro:
+   footer { 
+     background-color: #343a40 !important;
+     color: #ffffff !important;
+   }
+   footer small { color: #cccccc !important; }
+   
+   Para un footer azul:
+   footer { 
+     background-color: #007bff !important;
+     color: #ffffff !important;
+   }
+   footer small { color: #e0e0e0 !important; }
+   
+   Para un footer transparente:
+   footer { 
+     background-color: transparent !important;
+     color: #333333 !important;
+   }
+   
+   ============================================ */
+
+
+
+

@@ -1,0 +1,189 @@
+/* ============================================
+   ESTILOS DEL LOGIN - MODIFICA LOS COLORES AQUÍ
+   ============================================ */
+
+/* Overlay del modal (fondo oscuro detrás del modal) */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5) !important;
+  /* Cambia la opacidad: rgba(0, 0, 0, 0.5) donde 0.5 es la opacidad (0-1)
+     Ejemplos:
+     - Más oscuro: rgba(0, 0, 0, 0.7)
+     - Más claro: rgba(0, 0, 0, 0.3)
+     - Color diferente: rgba(0, 50, 100, 0.5)
+  */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Contenedor del modal (la caja blanca) */
+.modal-container {
+  display: flex;
+  width: 80%;
+  max-width: 900px;
+  height: 500px;
+  background: #ffffff !important; /* Fondo blanco - Cambia este valor */
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Secciones del modal */
+.modal-section {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ============================================
+   SECCIÓN IZQUIERDA - LOGIN
+   ============================================ */
+
+/* Fondo de la sección de login */
+.login-section {
+  background: #ffffff !important; /* Fondo blanco - Cambia este valor */
+}
+
+/* Título "Iniciar Sesión" */
+.titulo-login {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333333 !important; /* Color oscuro - Cambia este valor */
+}
+
+/* Subtítulo */
+.subtitulo-login {
+  color: #666666 !important; /* Color gris - Cambia este valor */
+  margin-bottom: 30px;
+}
+
+/* Labels de los campos */
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333333 !important; /* Color oscuro - Cambia este valor */
+  font-weight: 500;
+}
+
+/* Campos de entrada (inputs) */
+.form-control {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dddddd !important; /* Borde gris claro - Cambia este valor */
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #ffffff !important;
+  color: #333333 !important;
+}
+
+.form-control:focus {
+  border-color: #007bff !important; /* Borde azul al enfocar - Cambia este valor */
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* Botón "INICIAR SESIÓN" */
+.btn-iniciar {
+  width: 100%;
+  padding: 14px;
+  background: #007bff !important; /* Azul - Cambia este valor */
+  color: #ffffff !important; /* Texto blanco - Cambia este valor */
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-iniciar:hover {
+  background: #0056b3 !important; /* Azul más oscuro al pasar el mouse - Cambia este valor */
+}
+
+/* Mensaje de error */
+.error-mensaje {
+  background-color: #f8d7da !important; /* Fondo rojo claro - Cambia este valor */
+  color: #721c24 !important; /* Texto rojo oscuro - Cambia este valor */
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  border: 1px solid #f5c6cb !important; /* Borde rojo claro - Cambia este valor */
+}
+
+/* ============================================
+   SECCIÓN DERECHA - REGISTRO
+   ============================================ */
+
+/* Fondo de la sección de registro (gradiente azul) */
+.registro-section {
+  background: linear-gradient(135deg, #007bff, #00aaff) !important;
+  /* Cambia los colores del gradiente:
+     linear-gradient(135deg, #color1, #color2)
+     Ejemplos:
+     - Verde: linear-gradient(135deg, #11998e, #38ef7d)
+     - Morado: linear-gradient(135deg, #667eea, #764ba2)
+     - Naranja: linear-gradient(135deg, #f093fb, #f5576c)
+  */
+  color: #ffffff !important;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Título "¡Hola!" */
+.titulo-registro {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #ffffff !important; /* Color blanco - Cambia este valor */
+}
+
+/* Texto descriptivo */
+.texto-registro {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  color: #ffffff !important; /* Color blanco - Cambia este valor */
+}
+
+/* Botón "Registrarse" */
+.btn-registrarse {
+  padding: 14px 40px;
+  background: transparent !important;
+  color: #ffffff !important; /* Texto blanco - Cambia este valor */
+  border: 2px solid #ffffff !important; /* Borde blanco - Cambia este valor */
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-registrarse:hover {
+  background: #ffffff !important; /* Fondo blanco al pasar el mouse - Cambia este valor */
+  color: #007bff !important; /* Texto azul al pasar el mouse - Cambia este valor */
+}
+
+/* ============================================
+   EJEMPLOS DE COLORES PERSONALIZADOS:
+   ============================================
+   
+   Para cambiar el botón de iniciar sesión:
+   .btn-iniciar { background: #28a745 !important; } (verde)
+   .btn-iniciar { background: #6f42c1 !important; } (morado)
+   .btn-iniciar { background: #ffc107 !important; } (amarillo)
+   
+   Para cambiar el gradiente de registro:
+   .registro-section { background: linear-gradient(135deg, #667eea, #764ba2) !important; } (morado)
+   .registro-section { background: linear-gradient(135deg, #f093fb, #f5576c) !important; } (rosa)
+   
+   ============================================ */

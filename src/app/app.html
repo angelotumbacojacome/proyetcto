@@ -1,0 +1,8 @@
+<app-header [usuarioLogueado]="usuarioLogueado" [nombreUsuario]="nombreUsuario" (loginClick)="mostrarModal = true"></app-header>
+<app-pagina-inicial [usuarioLogueado]="usuarioLogueado"></app-pagina-inicial>
+<app-copyright></app-copyright>
+
+<app-login [mostrarModal]="mostrarModal" 
+           (modalCerrado)="mostrarModal = false"
+           (loginExitoso)="onLoginExitoso($event)">
+</app-login>

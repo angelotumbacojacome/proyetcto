@@ -1,0 +1,157 @@
+/* ============================================
+   ESTILOS DE CARDS - MODIFICA LOS COLORES AQUÍ
+   ============================================ */
+
+/* Contenedor principal de las cards */
+.cards-container {
+  background: linear-gradient(135deg, #0A2533 , #0E3A56) !important; /* Gradiente azul - Mismo que la sección hero */
+  padding: 60px 0;
+  /* Cambia los colores del gradiente:
+     linear-gradient(135deg, #color1, #color2)
+     Ejemplos:
+     - Azul oscuro: linear-gradient(135deg, #1e3c72, #2a5298)
+     - Verde: linear-gradient(135deg, #11998e, #38ef7d)
+     - Morado: linear-gradient(135deg, #667eea, #764ba2)
+  */
+}
+
+/* ============================================
+   ESTILOS DE CADA CARD
+   ============================================ */
+
+/* Card individual */
+.card-custom {
+  background-color: #fffafa !important; /* Fondo blanco de la card - Cambia este valor */
+  border-radius: 12px !important; /* Bordes redondeados - Cambia este valor */
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important; /* Sombra - Cambia este valor */
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e0e0e0 !important; /* Borde gris claro - Cambia este valor */
+}
+
+/* Efecto hover en la card */
+.card-custom:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15) !important; /* Sombra más intensa al pasar el mouse - Cambia este valor */
+  /* Ejemplos de colores de sombra:
+     - Azul: rgba(0, 123, 255, 0.2)
+     - Verde: rgba(40, 167, 69, 0.2)
+     - Morado: rgba(111, 66, 193, 0.2)
+  */
+}
+
+/* ============================================
+   IMAGEN DE LA CARD
+   ============================================ */
+
+/* Contenedor de la imagen */
+.card-image {
+  width: 100%;
+  height: 200px; /* Altura de la imagen - Cambia este valor */
+  overflow: hidden;
+  background-color: #f8f9fa !important; /* Fondo mientras carga la imagen - Cambia este valor */
+}
+
+/* Imagen dentro de la card */
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Mantiene la proporción de la imagen */
+  transition: transform 0.3s ease;
+}
+
+/* Efecto zoom en la imagen al pasar el mouse */
+.card-custom:hover .card-image img {
+  transform: scale(1.1);
+}
+
+/* ============================================
+   CONTENIDO DE LA CARD
+   ============================================ */
+
+/* Contenedor del contenido (título y texto) */
+.card-content {
+  padding: 20px !important; /* Espaciado interno - Cambia este valor */
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #555555 !important; /* Fondo del contenido - Cambia este valor */
+}
+
+/* Título de la card */
+.card-title {
+  font-size: 1.5rem !important; /* Tamaño del título - Cambia este valor */
+  font-weight: bold;
+  color: #ffffff !important; /* Color blanco - Cambia este valor */
+  margin-bottom: 12px;
+  /* Ejemplos:
+     - Blanco: #ffffff
+     - Gris claro: #f0f0f0
+     - Amarillo: #ffc107
+  */
+}
+
+/* Texto descriptivo de la card */
+.card-text {
+  font-size: 1rem !important; /* Tamaño del texto - Cambia este valor */
+  color: #8a8a8a !important; /* Color gris claro - Cambia este valor */
+  line-height: 1.6;
+  margin: 0;
+  flex-grow: 1;
+  /* Ejemplos:
+     - Blanco: #ffffff
+     - Gris claro: #e0e0e0
+     - Gris medio: #cccccc
+  */
+}
+
+/* ============================================
+   EJEMPLOS DE COLORES PERSONALIZADOS:
+   ============================================
+   
+   Para cards con fondo de color:
+   .card-custom { 
+     background-color: #f8f9fa !important;
+     border: 1px solid #dee2e6 !important;
+   }
+   
+   Para cards con borde de color:
+   .card-custom { 
+     border: 2px solid #007bff !important;
+   }
+   
+   Para títulos de color azul:
+   .card-title { color: #007bff !important; }
+   
+   Para títulos de color verde:
+   .card-title { color: #28a745 !important; }
+   
+   Para sombras de color:
+   .card-custom:hover { 
+     box-shadow: 0 8px 16px rgba(0, 123, 255, 0.3) !important;
+   }
+   
+   ============================================ */
+
+/* ============================================
+   RESPONSIVE (Opcional - ya está con Bootstrap)
+   ============================================ */
+
+@media (max-width: 768px) {
+  .card-content {
+    padding: 15px !important;
+  }
+  
+  .card-title {
+    font-size: 1.25rem !important;
+  }
+  
+  .card-text {
+    font-size: 0.9rem !important;
+  }
+}
+
+

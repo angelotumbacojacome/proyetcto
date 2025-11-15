@@ -1,0 +1,72 @@
+/* ============================================
+   ESTILOS DE PÁGINA INICIAL - MODIFICA LOS COLORES AQUÍ
+   ============================================ */
+
+/* Sección Hero (fondo principal con gradiente) */
+.hero {
+  height: 50vh;
+  background: linear-gradient(135deg, #0A2533 , #0E3A56) !important;
+  /* Cambia los colores del gradiente:
+     linear-gradient(135deg, #color1, #color2)
+     Ejemplos:
+     - Azul oscuro: linear-gradient(135deg, #1e3c72, #2a5298)
+     - Verde: linear-gradient(135deg, #11998e, #38ef7d)
+     - Morado: linear-gradient(135deg, #667eea, #764ba2)
+     - Naranja: linear-gradient(135deg, #f093fb, #f5576c)
+  */
+}
+
+/* Color del texto principal */
+.hero h1 {
+  color: #ffffff !important; /* Color blanco - Cambia este valor */
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+/* Color del texto descriptivo */
+.hero p {
+  color: #ffffff !important; /* Color blanco - Cambia este valor */
+}
+
+/* Color del texto destacado (TechNova) */
+.hero strong {
+  color: #ffffff !important; /* Color blanco - Cambia este valor */
+  font-weight: bold;
+}
+
+/* Botón "Conoce más" */
+.hero .btn-light {
+  background-color: #ffffff !important; /* Fondo blanco - Cambia este valor */
+  color: #007bff !important; /* Texto azul - Cambia este valor */
+  border-color: #ffffff !important;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.hero .btn-light:hover {
+  background-color: #f8f9fa !important; /* Fondo gris claro al pasar el mouse */
+  color: #0056b3 !important; /* Texto azul más oscuro */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================================
+   EJEMPLOS DE COLORES PERSONALIZADOS:
+   ============================================
+   
+   Para cambiar el gradiente del fondo:
+   .hero { background: linear-gradient(135deg, #667eea, #764ba2) !important; } (morado)
+   .hero { background: linear-gradient(135deg, #f093fb, #f5576c) !important; } (rosa)
+   .hero { background: linear-gradient(135deg, #4facfe, #00f2fe) !important; } (azul claro)
+   
+   Para cambiar el color del texto:
+   .hero h1 { color: #f0f0f0 !important; } (gris claro)
+   .hero p { color: #e0e0e0 !important; } (gris más claro)
+   
+   ============================================ */
+
+
+
+

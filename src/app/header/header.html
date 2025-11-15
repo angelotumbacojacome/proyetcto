@@ -1,0 +1,19 @@
+<nav class="navbar navbar-dark bg-dark px-4 d-flex justify-content-between align-items-center">
+    <span class="navbar-brand mb-0 h1 text-white">
+      <span *ngIf="!usuarioLogueado">Inicie sesión para continuar</span>
+      <span *ngIf="usuarioLogueado">Bienvenido, {{ nombreUsuario }}</span>
+    </span>
+    
+    <!-- Botones cuando NO está logueado -->
+    <div *ngIf="!usuarioLogueado" class="d-flex gap-2">
+        <button class="btn btn-primary" (click)="abrirLogin()">Iniciar Sesión</button>
+    </div>
+    
+    <!-- Botones cuando SÍ está logueado -->
+    <div *ngIf="usuarioLogueado" class="d-flex gap-2">
+        <button class="btn btn-primary" (click)="irAPedidos()">Pedidos</button>
+        <button class="btn btn-primary" (click)="irAFacturar()">Facturar</button>
+        <button class="btn btn-primary" (click)="irAInventario()">Inventario</button>
+        <button class="btn btn-danger" (click)="cerrarSesion()">Cerrar Sesión</button>
+    </div>
+</nav>
